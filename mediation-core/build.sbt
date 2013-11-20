@@ -14,6 +14,8 @@ libraryDependencies += "ch.qos.logback" % "logback-classic" % "1.0.7"
 // rifle assembler
 libraryDependencies += "net.sourceforge.rifle" % "rifle-assembler" % "1.0"
 
+// TODO add apache commons-cli parser
+
 // Test: junit
 libraryDependencies += "junit" % "junit" % "4.8.1" % "test"
 
