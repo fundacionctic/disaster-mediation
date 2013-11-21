@@ -39,7 +39,7 @@ import scala.xml.Elem
 class MediationComponentImplTest()
   extends MediationComponentImpl with FunSuite with Logging with ShouldMatchers {
 
-    def fixture = new {
+    def fixture1 = new {
       val rulesFilename = "dk-to-de.jenarules"      
       val rulesFile = this.getClass.getClassLoader.getResource(rulesFilename)
       addRules(rulesFile)
@@ -55,8 +55,28 @@ class MediationComponentImplTest()
       val modelAsString = new String(os.toByteArray(), "UTF-8")
     }
 
-    test("test if rules are applied") {
-      // println("output: " + fixture.modelAsString)
-      fixture.modelAsString should include ("<rdf:Description rdf:about=\"http://localhost:8080/tabels/project/ekofisk-dk/resource/1\">\n    <dct:subject rdf:resource=\"http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10\"/>")
+    def fixture2 = new {
+      val rulesFilename = "dk-to-de.jenarules"      
+      val rulesFile = this.getClass.getClassLoader.getResource(rulesFilename)
+      addRules(rulesFile)
+      val emergelModelFilename = "all-classifications-one.rdf"
+      val emergelModelFile = this.getClass.getClassLoader.getResource(emergelModelFilename)
+      addMetadata(emergelModelFile)
+      val modelFilename = "ekofisk-dk-oneresource.rdf"
+      val modelFile = this.getClass.getClassLoader.getResource(modelFilename)
+      addMetadata(modelFile)
+      val model = execute()
+      val os = new ByteArrayOutputStream()
+      model.write(os, "RDF/XML")
+      val modelAsString = new String(os.toByteArray(), "UTF-8")
+    }
+
+    ignore("test if rules are applied on complete model") {
+      fixture1.modelAsString should include ("<rdf:Description rdf:about=\"http://localhost:8080/tabels/project/ekofisk-dk/resource/1\">\n    <dct:subject rdf:resource=\"http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10\"/>")
+    }
+
+    test("test if rules are applied on lite model") {
+      // println("output: " + fixture2.modelAsString)
+      fixture2.modelAsString should include ("<rdf:Description rdf:about=\"http://localhost:8080/tabels/project/ekofisk-dk/resource/1\">\n    <dct:subject rdf:resource=\"http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10\"/>")
     }
 }

@@ -1,0 +1,27 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:my="http://localhost:8080/tabels/project/uk-classification-all/resource/"
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:emergel="http://purl.org/emergel#" > 
+    <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-18">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10"/>
+    
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+<rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10">
+    <skos:prefLabel>Wasserfahrzeug der OÃàlabwehr</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <!-- this is taken from ekofisk-de -->
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:prefLabel>10.2.6.10</skos:prefLabel>
+    <emergel:prefStyle rdf:resource="http://localhost:8080/tabels/project/ekofisk-de/json/ekofisk-de-1-4.json"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/ekofisk-de/resource/collection"/>
+  </rdf:Description>
+</rdf:RDF>
