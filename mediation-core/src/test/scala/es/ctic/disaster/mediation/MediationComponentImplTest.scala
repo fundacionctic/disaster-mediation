@@ -56,7 +56,7 @@ class MediationComponentImplTest()
     }
 
     test("test if rules are applied") {
-      println("output: " + fixture.modelAsString)
+      // println("output: " + fixture.modelAsString)
       fixture.modelAsString should include ("<rdf:Description rdf:about=\"http://localhost:8080/tabels/project/ekofisk-dk/resource/1\">\n    <dct:subject rdf:resource=\"http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10\"/>")
     }
 }
