@@ -6,15 +6,19 @@ organization := "es.ctic.disaster"
 
 scalaVersion := "2.10.0"
 
-// logging
+// logging: grizzled + logback
 libraryDependencies += "org.clapper" %% "grizzled-slf4j" % "1.0.1"
 
 libraryDependencies += "ch.qos.logback" % "logback-classic" % "1.0.7"
 
-// rifle assembler
-libraryDependencies += "net.sourceforge.rifle" % "rifle-assembler" % "1.0"
+// jena
+libraryDependencies += "com.hp.hpl.jena" % "jena" % "2.6.3" exclude("org.slf4j", "slf4j-log4j12")
 
-// TODO add apache commons-cli parser
+// jena arq
+libraryDependencies += "com.hp.hpl.jena" % "arq" % "2.8.8"  exclude("org.slf4j", "slf4j-log4j12")
+
+// apache commons-cli parser
+libraryDependencies += "commons-cli" % "commons-cli" % "1.2"
 
 // Test: junit
 libraryDependencies += "junit" % "junit" % "4.8.1" % "test"
@@ -25,20 +29,16 @@ libraryDependencies += "org.scalatest" %% "scalatest" % "1.9.1" % "test"
 // Test: ScalaMock
 // libraryDependencies += "org.scalamock" %% "scalamock-scalatest-support" % "2.4" % "test"
 
-// resolvers ++= Seq(
-//   "Akka Repository" at "http://repo.akka.io/releases/",
-//   "Spray Repository" at "http://repo.spray.cc/")
-
 // For ScalaMock
-resolvers += "Sonatype OSS Releases" at "http://oss.sonatype.org/content/repositories/releases/"
+// resolvers += "Sonatype OSS Releases" at "http://oss.sonatype.org/content/repositories/releases/"
 
 resolvers += "3rd party repo" at "http://devit.fundacionctic.org:8081/nexus/content/repositories/thirdparty/"
 
-resolvers += "CTIC releases" at "http://devit.fundacionctic.org:8081/nexus/content/repositories/releases/"
+resolvers += "CTIC public releases" at "http://devit.fundacionctic.org:8081/nexus/content/repositories/releases/"
 
-resolvers += "CTIC releases" at "http://devit.fundacionctic.org:8081/nexus/content/repositories/private-releases/"
+resolvers += "CTIC private releases" at "http://devit.fundacionctic.org:8081/nexus/content/repositories/private-releases/"
 
-resolvers += "CTIC snapshots"  at "http://devit.fundacionctic.org:8081/nexus/content/repositories/private-snapshots/"
+resolvers += "CTIC private snapshots"  at "http://devit.fundacionctic.org:8081/nexus/content/repositories/private-snapshots/"
 
 // local mvn repo
 // FIXME configure maven repo at ~/.sbt/local.sbt
@@ -57,3 +57,6 @@ publishTo <<= (version) { version: String =>
 
 credentials += Credentials(Path.userHome / ".ivy2" / ".credentials")
 
+// for sbt-dependency-graph plugin
+// run with sbt dependency-graph
+net.virtualvoid.sbt.graph.Plugin.graphSettings

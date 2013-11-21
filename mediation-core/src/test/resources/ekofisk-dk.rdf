@@ -1,0 +1,118 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dcat="http://www.w3.org/ns/dcat#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:my="http://localhost:8080/tabels/project/ekofisk-dk/resource/"
+    xmlns:neogeogeometry="http://geovocab.org/geometry#"
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:neogeospatial="http://geovocab.org/spatial#"
+    xmlns:project="http://localhost:8080/tabels/project/ekofisk-dk/"
+    xmlns:foaf="http://xmlns.com/foaf/0.1/#"
+    xmlns:emergel="http://purl.org/emergel#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.0="http://www.w3.org/2003/01/geo/wgs84_pos#" > 
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/kml">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-19">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:prefLabel>dk-classif-19</skos:prefLabel>
+    <emergel:prefStyle rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/json/ekofisk-dk-1-1.json"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/resource/collection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.3.kml">
+    <rdf:type rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#Point"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/1">
+    <rdf:type rdf:resource="http://geovocab.org/spatial#Feature"/>
+    <my:id rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</my:id>
+    <my:type>dk-classif-18</my:type>
+    <neogeogeometry:geometry rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.1.kml"/>
+    <dct:subject rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-18"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-20">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:prefLabel>dk-classif-20</skos:prefLabel>
+    <emergel:prefStyle rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/json/ekofisk-dk-1-4.json"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/resource/collection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-18">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:prefLabel>dk-classif-18</skos:prefLabel>
+    <emergel:prefStyle rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/json/ekofisk-dk-1-3.json"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/resource/collection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/id">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.4.kml">
+    <rdf:type rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#Point"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-17">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:prefLabel>dk-classif-17</skos:prefLabel>
+    <emergel:prefStyle rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/json/ekofisk-dk-1-2.json"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/resource/collection"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/type">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/12">
+    <rdf:type rdf:resource="http://geovocab.org/spatial#Feature"/>
+    <my:id rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</my:id>
+    <my:type>dk-classif-19</my:type>
+    <neogeogeometry:geometry rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.4.kml"/>
+    <dct:subject rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-19"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.6.kml">
+    <rdf:type rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#Point"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/geometry">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/4">
+    <rdf:type rdf:resource="http://geovocab.org/spatial#Feature"/>
+    <my:id rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</my:id>
+    <my:type>dk-classif-17</my:type>
+    <neogeogeometry:geometry rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.3.kml"/>
+    <dct:subject rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-17"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/3">
+    <rdf:type rdf:resource="http://geovocab.org/spatial#Feature"/>
+    <my:id rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</my:id>
+    <my:type>dk-classif-17</my:type>
+    <neogeogeometry:geometry rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.2.kml"/>
+    <dct:subject rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-17"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.1.kml">
+    <rdf:type rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#Point"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.2.kml">
+    <rdf:type rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#Point"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/18">
+    <rdf:type rdf:resource="http://geovocab.org/spatial#Feature"/>
+    <my:id rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</my:id>
+    <my:type>dk-classif-20</my:type>
+    <neogeogeometry:geometry rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.6.kml"/>
+    <dct:subject rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-20"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/ekofisk-dk.shp.zip">
+    <skos:prefLabel>ekofisk-dk.shp.zip</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:narrower rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-19"/>
+    <skos:narrower rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-17"/>
+    <skos:narrower rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-18"/>
+    <skos:narrower rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-20"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.5.kml">
+    <rdf:type rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#Point"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/17">
+    <rdf:type rdf:resource="http://geovocab.org/spatial#Feature"/>
+    <my:id rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</my:id>
+    <my:type>dk-classif-20</my:type>
+    <neogeogeometry:geometry rdf:resource="http://localhost:8080/tabels/project/ekofisk-dk/kml/ekofisk-dk.5.kml"/>
+    <dct:subject rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-20"/>
+  </rdf:Description>
+</rdf:RDF>

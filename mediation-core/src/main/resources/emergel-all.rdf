@@ -1,0 +1,776 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:my="http://localhost:8080/tabels/project/emergel-uk/resource/"
+    xmlns:emergel="http://purl.org/emergel#" > 
+  <rdf:Description rdf:about="http://purl.org/emergel#s0010_R01---g">
+    <skos:prefLabel>Scheepsongeval</skos:prefLabel>
+    <dct:description>Ship accident</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/p9b4ix8hgc3ypdp/s0010_R01---g.jpg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#10.2.6.10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-18"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-18"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-5">
+    <skos:prefLabel>Gefahr (allgemein)</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/t4l8hhwb031mib6/gefahr.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-5"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-5"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-5"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-6">
+    <skos:prefLabel>Threat (urgent)</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-6"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-6"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-6"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-3">
+    <skos:prefLabel>Brand</skos:prefLabel>
+    <dct:description>Fire</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-3"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-3"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-3"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-13">
+    <skos:prefLabel>Command Room and dispatch room</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-13"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-13"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-13"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-17">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/k629go1wzkaxn39/Chemical%20Release.svg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0280_A06---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-17"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#1.11"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-2">
+    <skos:prefLabel>Initial Fire</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-2"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-2"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-2"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-4">
+    <skos:prefLabel>Pomp opstelplaats</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/l9uxp6pugefzrcz/pomp.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-4"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-4"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-4"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#1.10">
+    <skos:prefLabel>Sonstige gro√üflaÃàchige Schadensgebiete</skos:prefLabel>
+    <dct:description>Nature reserve</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/dqry3xlt655xl07/1.10.jpg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s1150---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-19"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-19"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#s0600_B04---g">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/21ytrgqil64cyo7/s0600_B04---g.jpg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#10.2.6.2"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-20"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-20"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-15">
+    <skos:prefLabel>Wegblokkade</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/i0sdgdl9d2cum22/wegblokkade.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-15"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-15"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-15"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-15">
+    <skos:prefLabel>Vejblokering</skos:prefLabel>
+    <dct:description>Blockage
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/x6leymlzk8rqqp2/Blockage.JPG</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-15"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-15"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-15"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#s0200---g">
+    <skos:prefLabel>Explosie</skos:prefLabel>
+    <dct:description>Explosion</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/hqce1bb2diywfd3/s0020_R02---g.jpg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#10.9.28"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-16"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-16"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-8">
+    <skos:prefLabel>Forsyningsselskab</skos:prefLabel>
+    <dct:description>Water supply
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/b7vqso7ul66j1i0/Water%20supply.JPG</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-8"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-8"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-8"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-9">
+    <skos:prefLabel>Helicopterlandingsplaats</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/1hgqt6drp41j26y/helicopterlandingsplaats.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-9"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-9"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-9"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-12">
+    <skos:prefLabel>St√∏tte</skos:prefLabel>
+    <dct:description>support unit              ( STPKT)</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-12"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-12"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-12"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-12">
+    <skos:prefLabel>Ger√§tewagen</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/a6vziucv3hoqoly/rettungstransportwagen.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-12"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-12"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-12"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-19">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/sd7qnemmrgi9hor/naturreservat.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#1.10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s1150---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-19"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-1">
+    <skos:prefLabel>Copi</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/au1b1fqyg0ucfm0/copi.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-1"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-1"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-1"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-11">
+    <skos:prefLabel>Schuimblus voertuig</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/v4og08bhqri0zv6/schuimblus_voertuig.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-11"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-11"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-11"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-18">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/0lgemu4tgyc0pcg/Oil%20Refinery.svg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0010_R01---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-18"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#10.2.6.10"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-1">
+    <skos:prefLabel>Incident Command Point</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-1"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-1"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-1"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-2">
+    <skos:prefLabel>H√¶ndelse brand</skos:prefLabel>
+    <dct:description>initial fire</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-2"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-2"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-2"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-12">
+    <skos:prefLabel>Technical/material  support</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-12"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-12"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-12"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-4">
+    <skos:prefLabel>Stelle/Ort der Pumpen</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/hssk6h3pbtof11b/gefahr_akut.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-4"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-4"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-4"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-5">
+    <skos:prefLabel>Gevaar</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/m9ou60qmtofhydo/gevaar.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-5"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-5"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-5"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-15">
+    <skos:prefLabel>Blockiert</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/sbwgnhr5hl72jdc/wasserversorgung.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-15"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-15"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-15"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#1.11">
+    <skos:prefLabel>Kontaminiertes Gebiet</skos:prefLabel>
+    <dct:description>Oil spill</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/cya1jcucqikt7a8/oil-spill.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0280_A06---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-17"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-17"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-9">
+    <skos:prefLabel>Helikopterlandingsplads</skos:prefLabel>
+    <dct:description>Helipad
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/w4zge51ixu3l1ce/Helipad.JPG</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-9"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-9"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-9"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-5">
+    <skos:prefLabel>Threat (general)</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-5"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-5"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-5"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-11">
+    <skos:prefLabel>Brandbil</skos:prefLabel>
+    <dct:description>Fire unit(BRA)</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-11"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-11"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-11"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-16">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/7azpo78hzuv7vcn/explosion.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#10.9.28"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0200---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-16"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-9">
+    <skos:prefLabel>Helipad, Helicopert Helicopter landing area</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-9"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-9"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-9"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-6">
+    <skos:prefLabel>Gevaar acuut</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/wk5owr33mlhrkte/gevaar_acuut.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-6"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-6"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-6"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-11">
+    <skos:prefLabel>Schauml√∂schfahrzeug</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/i85xo2i0vv9cx1y/pumpen.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-11"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-11"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-11"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-12">
+    <skos:prefLabel>Materiaal wagen</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/421xfu1aa4sywab/materiaal_wagen.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-12"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-12"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-12"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#german-classification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <skos:prefLabel>German classification</skos:prefLabel>
+    <dct:description>German classification</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dutch-classification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <skos:prefLabel>Dutch classification</skos:prefLabel>
+    <dct:description>Dutch handling codes</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-7">
+    <skos:prefLabel>L√∂schzug Aus Coesfeld</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/5slw906tru0ul9z/hubschrauberlandeplatz.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-7"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-7"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-7"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-8">
+    <skos:prefLabel>L√∂schzug Wasserversorgung</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/3ed6031bbo164jk/leitstelle_einsatzzentrale.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-8"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-8"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-8"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-4">
+    <skos:prefLabel>Position of Pump</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-4"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-4"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-4"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-19">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>nature.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s1150---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-19"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#1.10"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-2">
+    <skos:prefLabel>Brandhaard</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/8kgx3s1r97ejqi5/brandhaard.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-2"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-2"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-2"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-14">
+    <skos:prefLabel>Polizeiwagen</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/2ztn65xvvounn5q/vollbrand.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-14"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-14"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-14"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#s1150---g">
+    <skos:prefLabel>Natuurgebied</skos:prefLabel>
+    <dct:description>Nature reserve</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/mdkaym4ou6u6cs4/s1150---g.jpg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#1.10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-19"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-19"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-8">
+    <skos:prefLabel>Company for Water Supply</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-8"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-8"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-8"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#danish-classification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <skos:prefLabel>Danish classification</skos:prefLabel>
+    <dct:description>Danish classification</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-5">
+    <skos:prefLabel>H√¶ndelse</skos:prefLabel>
+    <dct:description>Incident (Complete with color coding and pictograms)
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/w5elt3e9fsd6juh/Incident.JPG</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-5"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-5"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-5"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-6">
+    <skos:prefLabel>S√¶rlige h√¶ndelser</skos:prefLabel>
+    <dct:description>Special hazards or damage marker, the type indicated in the triangle
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-6"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-6"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-6"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-13">
+    <skos:prefLabel>KSN</skos:prefLabel>
+    <dct:description>Headquarters (HQ)</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/5tnmpbt5la6nizq/HQ%28KSN%29.JPG</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-13"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-13"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-13"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-11">
+    <skos:prefLabel>Fire truck Foam </skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-11"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-11"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-11"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-1">
+    <skos:prefLabel>KST </skos:prefLabel>
+    <dct:description>Incident command point</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/p63y7qeog32itku/KST%20Command%20point.JPG</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-1"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-1"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-1"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-3">
+    <skos:prefLabel>Brand: Vollbrand</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/t6vtvzlzb8lxjr2/entstehungsbrand.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-3"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-3"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-3"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-2">
+    <skos:prefLabel>Brand: Entstehungsbrand</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/nux5cgis96r7irt/blockiert.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-2"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-2"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-2"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#10.2.6.2">
+    <skos:prefLabel>Wasserfahrzeug Boot oder Schiff</skos:prefLabel>
+    <dct:description>Maritime unit</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/qma4o19hoez1y4j/10.2.6.2.jpg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0600_B04---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-20"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-20"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-7">
+    <skos:prefLabel>Brandweercompagniecoesfeld</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/xvki0buqrqowolc/brandweercompagnie.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-7"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-7"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-7"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#10.2.6.10">
+    <skos:prefLabel>Wasserfahrzeug der OÃàlabwehr</skos:prefLabel>
+    <dct:description>Ship accident</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/f7c7g384qqvp2t1/10.2.6.10.jpg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0010_R01---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-18"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-18"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-10">
+    <skos:prefLabel>Ambulance</skos:prefLabel>
+    <dct:description>Ambulance(AMB)
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/gvadjy2e3lspy8v/Ambulance.JPG</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-10"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-17">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/u9i7hp9jj9hl1vv/oil-spill.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#1.11"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0280_A06---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-17"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-13">
+    <skos:prefLabel>Meldkamer of crisis ruimte</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/ajf7ywx06wtfbun/meldkamer_of_crisis_ruimte.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-13"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-13"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-13"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-16">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0200---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-16"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#10.9.28"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-10">
+    <skos:prefLabel>Rettungstransportwagen</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/orynfo3ku75dcyw/polizeiwagen.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-10"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-3">
+    <skos:prefLabel>Full Fire</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-3"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-3"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-3"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-20">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/xa6evzro20pwtdm/Fire%20engine.JPG</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#10.2.6.2"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0600_B04---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-20"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-9">
+    <skos:prefLabel>Hubschrauberlandeplatz</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/5x8mdkw02im8tyu/l%C3%B6schzug.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-9"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-9"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-9"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-3">
+    <skos:prefLabel>Vuurfront</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/ror3z49kob7ii2a/vuurfront.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-3"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-3"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-3"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-4">
+    <skos:prefLabel>Pumpeposition</skos:prefLabel>
+    <dct:description>Pumping station
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/bhfdgdjey6w0g71/pumping%20station.JPG</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-4"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-4"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-4"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-14">
+    <skos:prefLabel>Police vehicle</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-14"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-14"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-14"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-20">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/uckvkhi6m207ezs/Maritime%20Incident%20Response%20Group.svg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0600_B04---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-20"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#10.2.6.2"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#10.9.28">
+    <skos:prefLabel>Gefahr durch Explosion</skos:prefLabel>
+    <dct:description>Explosion</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/xezg4oqtj75uwg5/10.9.28.jpg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0200---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-16"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-16"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-6">
+    <skos:prefLabel>Gefahr: akut</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/d679bodmiv8921v/ger%C3%A4tewagen.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-6"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-6"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-6"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-7">
+    <skos:prefLabel>Firefighting Company from Coesfeld (COE)</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-7"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-7"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-7"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-13">
+    <skos:prefLabel>Leitstelle/einsatzcentrale</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/eygz02d60cbzjsp/schauml%C3%B6schfahrzeug.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-13"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-13"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-13"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-7">
+    <skos:prefLabel>Brandv√¶sen </skos:prefLabel>
+    <dct:description>local firebrigade(BRA)</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-7"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-7"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-7"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-10">
+    <skos:prefLabel>Ambulance</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-10"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-14">
+    <skos:prefLabel>Politibil</skos:prefLabel>
+    <dct:description>Police unit(PO)
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/epyu1drg8ssxgsl/police%20unit.JPG</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-14"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-14"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-14"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#de-classif-1">
+    <skos:prefLabel>BefehlsstellederEinsatzleitung</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/pwtfu6u4fl8u4qm/befehlsstelle.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-1"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-1"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-1"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <skos:prefLabel>UK classification</skos:prefLabel>
+    <dct:description>UK classification</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-8">
+    <skos:prefLabel>Watertransport</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/sdtkiwzkz9ndqod/watertransport.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-8"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-8"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-8"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-10">
+    <skos:prefLabel>Ambulance</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/mxum6yd5ve5xmk7/ambulance.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-10"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#dk-classif-18">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/e2j6q62bl13k6u8/ship-accident.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#10.2.6.10"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#s0010_R01---g"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-18"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#uk-classif-15">
+    <skos:prefLabel>Road Block</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle></emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#nl-classif-15"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-15"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-15"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#nl-classif-14">
+    <skos:prefLabel>Politie voertuig</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/kxs62z01xsq6x7w/politie_voertuig.png</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#de-classif-14"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-14"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-14"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/emergel#s0280_A06---g">
+    <skos:prefLabel>Olieramp</skos:prefLabel>
+    <dct:description>Oil spill</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <emergel:prefStyle>https://www.dropbox.com/s/unnk8zqy6bojykf/s0280_A06---g.jpg</emergel:prefStyle>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#1.11"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#dk-classif-17"/>
+    <skos:exactMatch rdf:resource="http://purl.org/emergel#uk-classif-17"/>
+    <skos:inScheme rdf:resource="http://purl.org/emergel#dutch-classification"/>
+  </rdf:Description>
+</rdf:RDF>

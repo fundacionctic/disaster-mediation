@@ -1,0 +1,22 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix emergel: <http://purl.org/emergel#>.
+@prefix ex: <http://www.example.com#>.
+@prefix dct:     <http://purl.org/dc/terms/>.
+@prefix neogeospatial:  <http://geovocab.org/spatial#>.
+
+
+# Danish to German
+[R2:
+	(?feature dct:subject ?origConcept) 
+	(?origConcept skos:exactMatch ?destConcept) 
+	(?origConcept skos:inScheme <http://localhost:8080/tabels/project/danish-classification/resource/danish-classification>) 
+	(?destConcept skos:inScheme <http://localhost:8080/tabels/project/german-classification/resource/german-classification>) 
+	noValue(?feature ex:ruleFiredFor ex:SemanticWeb) 
+-> 
+	remove(0) 
+	(?feature dct:subject ?destConcept)  
+	(?feature ex:ruleFiredFor ex:SemanticWeb) hide(ex:ruleFiredFor)
+]
+
+
+	

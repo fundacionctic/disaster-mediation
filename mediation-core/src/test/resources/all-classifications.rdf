@@ -1,0 +1,682 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:my="http://localhost:8080/tabels/project/uk-classification-all/resource/"
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:emergel="http://purl.org/emergel#" > 
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-14">
+    <skos:prefLabel>Police vehicle</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-14"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-14"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-14"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-6">
+    <skos:prefLabel>Gevaar acuut</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-6"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-6"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-6"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-4">
+    <skos:prefLabel>Stelle/Ort der Pumpen</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-4"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-4"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-4"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-4">
+    <skos:prefLabel>Position of Pump</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-4"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-4"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-4"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-12">
+    <skos:prefLabel>Ger√§tewagen</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-12"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-12"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-12"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-8">
+    <skos:prefLabel>Company for Water Supply</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-8"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-8"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-8"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-13">
+    <skos:prefLabel>KSN</skos:prefLabel>
+    <dct:description>Headquarters (HQ)</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-13"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-13"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-13"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/s0280_A06---g">
+    <skos:prefLabel>Olieramp</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/1.11"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-17"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-17"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-17">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0280_A06---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/1.11"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-17"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-18">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0010_R01---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-18"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-3">
+    <skos:prefLabel>Brand</skos:prefLabel>
+    <dct:description>Fire</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-3"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-3"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-3"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-12">
+    <skos:prefLabel>Materiaal wagen</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-12"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-12"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-12"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-20">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0600_B04---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-20"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.2"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-8">
+    <skos:prefLabel>L√∂schzug Wasserversorgung</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-8"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-8"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-8"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-7">
+    <skos:prefLabel>Brandv√¶sen </skos:prefLabel>
+    <dct:description>local firebrigade(BRA)</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-7"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-7"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-7"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-10">
+    <skos:prefLabel>Ambulance</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-10"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-2">
+    <skos:prefLabel>Brandhaard</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-2"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-2"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-2"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/1.10">
+    <skos:prefLabel>Sonstige gro√üflaÃàchige Schadensgebiete</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s1150---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-19"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-19"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-10">
+    <skos:prefLabel>Ambulance</skos:prefLabel>
+    <dct:description>Ambulance(AMB)
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-10"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-5">
+    <skos:prefLabel>Gefahr (allgemein)</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-5"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-5"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-5"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-15">
+    <skos:prefLabel>Road Block</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-15"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-15"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-15"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-3">
+    <skos:prefLabel>Full Fire</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-3"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-3"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-3"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-7">
+    <skos:prefLabel>Brandweercompagniecoesfeld</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-7"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-7"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-7"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-13">
+    <skos:prefLabel>Leitstelle/einsatzcentrale</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-13"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-13"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-13"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-3">
+    <skos:prefLabel>Vuurfront</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-3"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-3"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-3"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-7">
+    <skos:prefLabel>Firefighting Company from Coesfeld (COE)</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-7"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-7"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-7"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-18">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0010_R01---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-18"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-20">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0600_B04---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.2"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-20"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-19">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s1150---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-19"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/1.10"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-1">
+    <skos:prefLabel>BefehlsstellederEinsatzleitung</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-1"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-1"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-1"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-11">
+    <skos:prefLabel>Schuimblus voertuig</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-11"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-11"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-11"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-14">
+    <skos:prefLabel>Politibil</skos:prefLabel>
+    <dct:description>Police unit(PO)
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-14"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-14"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-14"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-2">
+    <skos:prefLabel>H√¶ndelse brand</skos:prefLabel>
+    <dct:description>initial fire</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-2"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-2"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-2"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/1.11">
+    <skos:prefLabel>Kontaminiertes Gebiet</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0280_A06---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-17"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-17"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <skos:prefLabel>Dutch classification</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-11">
+    <skos:prefLabel>Fire truck Foam </skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-11"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-11"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-11"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-9">
+    <skos:prefLabel>Hubschrauberlandeplatz</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-9"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-9"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-9"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-6">
+    <skos:prefLabel>S√¶rlige h√¶ndelser</skos:prefLabel>
+    <dct:description>Special hazards or damage marker, the type indicated in the triangle
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-6"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-6"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-6"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-15">
+    <skos:prefLabel>Wegblokkade</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-15"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-15"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-15"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-16">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0200---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-16"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/10.9.28"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-8">
+    <skos:prefLabel>Watertransport</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-8"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-8"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-8"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/s0010_R01---g">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-18"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-18"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-2">
+    <skos:prefLabel>Initial Fire</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-2"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-2"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-2"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-19">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s1150---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/1.10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-19"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/german-classification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <skos:prefLabel>German classification</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-14">
+    <skos:prefLabel>Polizeiwagen</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-14"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-14"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-14"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-1">
+    <skos:prefLabel>KST </skos:prefLabel>
+    <dct:description>Incident command point</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-1"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-1"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-1"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-15">
+    <skos:prefLabel>Vejblokering</skos:prefLabel>
+    <dct:description>Blockage
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-15"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-15"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-15"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-6">
+    <skos:prefLabel>Gefahr: akut</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-6"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-6"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-6"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-10">
+    <skos:prefLabel>Rettungstransportwagen</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-10"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-2">
+    <skos:prefLabel>Brand: Entstehungsbrand</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-2"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-2"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-2"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-4">
+    <skos:prefLabel>Pomp opstelplaats</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-4"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-4"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-4"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-11">
+    <skos:prefLabel>Brandbil</skos:prefLabel>
+    <dct:description>Fire unit(BRA)</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-11"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-11"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-11"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-6">
+    <skos:prefLabel>Threat (urgent)</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-6"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-6"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-6"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-1">
+    <skos:prefLabel>Copi</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-1"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-1"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-1"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.2">
+    <skos:prefLabel>Wasserfahrzeug Boot oder Schiff</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0600_B04---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-20"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-20"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-14">
+    <skos:prefLabel>Politie voertuig</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-14"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-14"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-14"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-9">
+    <skos:prefLabel>Helikopterlandingsplads</skos:prefLabel>
+    <dct:description>Helipad
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-9"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-9"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-9"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/s1150---g">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/1.10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-19"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-19"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-5">
+    <skos:prefLabel>H√¶ndelse</skos:prefLabel>
+    <dct:description>Incident (Complete with color coding and pictograms)
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-5"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-5"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-5"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/s0600_B04---g">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.2"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-20"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-20"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/s0200---g">
+    <skos:prefLabel>Explosie</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/10.9.28"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-16"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-16"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-12">
+    <skos:prefLabel>Technical/material  support</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-12"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-12"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-12"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <skos:prefLabel>Danish classification</skos:prefLabel>
+    <dct:description>Danish classification provided by DBI</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-1">
+    <skos:prefLabel>Incident Command Point</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-1"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-1"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-1"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-9">
+    <skos:prefLabel>Helicopterlandingsplaats</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-9"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-9"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-9"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-17">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0280_A06---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-17"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/1.11"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-16">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0200---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/10.9.28"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-16"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-10">
+    <skos:prefLabel>Ambulance</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-10"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-10"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-7">
+    <skos:prefLabel>L√∂schzug Aus Coesfeld</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-7"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-7"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-7"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <skos:prefLabel>UK classification</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-9">
+    <skos:prefLabel>Helipad, Helicopert Helicopter landing area</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-9"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-9"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-9"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-5">
+    <skos:prefLabel>Gevaar</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-5"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-5"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-5"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-5">
+    <skos:prefLabel>Threat (general)</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-5"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-5"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-5"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/10.2.6.10">
+    <skos:prefLabel>Wasserfahrzeug der OÃàlabwehr</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0010_R01---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-18"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-18"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-3">
+    <skos:prefLabel>Brand: Vollbrand</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-3"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-3"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-3"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-12">
+    <skos:prefLabel>St√∏tte</skos:prefLabel>
+    <dct:description>support unit              ( STPKT)</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-12"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-12"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-12"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-11">
+    <skos:prefLabel>Schauml√∂schfahrzeug</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-11"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-11"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-11"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-8">
+    <skos:prefLabel>Forsyningsselskab</skos:prefLabel>
+    <dct:description>Water supply
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-8"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-8"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-8"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-13">
+    <skos:prefLabel>Meldkamer of crisis ruimte</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-13"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-13"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-13"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/dutch-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/10.9.28">
+    <skos:prefLabel>Gefahr durch Explosion</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/s0200---g"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-16"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-16"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-4">
+    <skos:prefLabel>Pumpeposition</skos:prefLabel>
+    <dct:description>Pumping station
+
+</dct:description>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-4"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-4"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-4"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/danish-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/german-classification/resource/de-classif-15">
+    <skos:prefLabel>Blockiert</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-15"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-15"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-15"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/german-classification"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/uk-classification/resource/uk-classif-13">
+    <skos:prefLabel>Command Room and dispatch room</skos:prefLabel>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/dutch-classification/resource/nl-classif-13"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/danish-classification/resource/dk-classif-13"/>
+    <skos:exactMatch rdf:resource="http://localhost:8080/tabels/project/german-classification/resource/de-classif-13"/>
+    <skos:inScheme rdf:resource="http://localhost:8080/tabels/project/uk-classification/resource/uk-classification"/>
+  </rdf:Description>
+</rdf:RDF>
