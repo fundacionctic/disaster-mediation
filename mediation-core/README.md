@@ -11,8 +11,33 @@ All projects are licensed under the Apache 2.0 license. Read each project LICENS
 ----
 ## Contents
 
+----
+## Getting started
 
+Example of execution on the command line:
+      
+      &> sbt "run-main es.ctic.disaster.mediation.CLI -o output.rdf \
+      -e src/test/resources/all-classifications-one.rdf  \
+      src/test/resources/dk-to-de.jenarules \
+      src/test/resources/ekofisk-dk-oneresource.rdf"
 
+----
+## Single executable jar      
+
+You can obtain a single jar containing the mediation component and all its dependencies 
+using the sbt assembly plugin. Execute the following to create the bundle:
+
+      &> sbt assembly
+
+To execute:
+
+      &> java -jar target/target/scala-2.10/mediation-core-assembly-0.1-SNAPSHOT.jar \
+      -o output.rdf \
+      -e src/test/resources/all-classifications-one.rdf  \
+      src/test/resources/dk-to-de.jenarules \
+      src/test/resources/ekofisk-dk-oneresource.rdf
+
+      
 ----
 ## Contact
 

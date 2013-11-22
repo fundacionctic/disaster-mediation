@@ -24,35 +24,40 @@ package es.ctic.disaster.mediation
 
 import java.io._
 import grizzled.slf4j.Logging
-import org.apache.commons.cli.{Options,PosixParser,CommandLine,HelpFormatter}
+import org.apache.commons.cli.{ Options, PosixParser, CommandLine, HelpFormatter }
 
 object CLI extends Logging {
-	lazy val mediator = new MediationComponentImpl()
+  lazy val mediator = new MediationComponentImpl()
+  val OPTION_EMERGEL: String = "e"
+  val OPTION_OUTPUT: String = "o"
 
-	def main(args: Array[String]) {
-		val options = new Options()	    
-	    options.addOption("o", true, "path to the output RDF file")
-	    val cliParser = new PosixParser()
-		try {
-			// parse input
-            val cmd : CommandLine = cliParser.parse(options, args)
-            if (cmd.getArgs.size < 2) throw new org.apache.commons.cli.ParseException("no input files")            
-            val inputFiles : Seq[File] = cmd.getArgs.map(new File(_))
-            // read jenarules
-            mediator.addAssemblyRules(inputFiles(0))
-			// read input rdf
-			mediator.addMetadata(inputFiles(1))
-            // process output	
-            val modelResult = mediator.execute()
-            logger.debug("Writing output (" + modelResult.size + " triples)")            
-			val os : OutputStream = if (cmd hasOption "o") new FileOutputStream(cmd getOptionValue "o") else System.out
-			modelResult.write(os, "RDF/XML")
-			if (cmd hasOption "o") { os.close() }
-        } catch {
-		    case e : org.apache.commons.cli.ParseException =>
-		      System.err.println(e.getMessage)
-              new HelpFormatter().printHelp("mediation [OPTIONS] [TRANSFORMATION RULES] [RDF INPUT]", options)		    
-			case e : Exception => logger.error("Internal error", e)
-		}
-	}
+  def main(args: Array[String]) {
+    val options = new Options()
+    options.addOption(OPTION_OUTPUT, true, "path to the output RDF file")
+    options.addOption(OPTION_EMERGEL, true, "path to emergel RDF file")
+    val cliParser = new PosixParser()
+    try {
+      // parse input
+      val cmd: CommandLine = cliParser.parse(options, args)
+      if (cmd.getArgs.size < 2) throw new org.apache.commons.cli.ParseException("no input files")
+      val inputFiles: Seq[File] = cmd.getArgs.map(new File(_))
+      // read jenarules
+      mediator.addAssemblyRules(inputFiles(0))
+      // read emergel
+      if (cmd hasOption OPTION_EMERGEL) mediator.addMetadata(new File(cmd getOptionValue OPTION_EMERGEL))
+      // read input rdf
+      mediator.addMetadata(inputFiles(1))
+      // process output	
+      val modelResult = mediator.execute()
+      logger.debug("Writing output (" + modelResult.size + " triples)")
+      val os: OutputStream = if (cmd hasOption OPTION_OUTPUT) new FileOutputStream(cmd getOptionValue OPTION_OUTPUT) else System.out
+      modelResult.write(os, "RDF/XML")
+      if (cmd hasOption OPTION_OUTPUT) { os.close() }
+    } catch {
+      case e: org.apache.commons.cli.ParseException =>
+        System.err.println(e.getMessage)
+        new HelpFormatter().printHelp("mediation [OPTIONS] [TRANSFORMATION RULES] [RDF INPUT]", options)
+      case e: Exception => logger.error("Internal error", e)
+    }
+  }
 }

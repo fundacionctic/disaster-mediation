@@ -40,6 +40,9 @@ resolvers += "CTIC private releases" at "http://devit.fundacionctic.org:8081/nex
 
 resolvers += "CTIC private snapshots"  at "http://devit.fundacionctic.org:8081/nexus/content/repositories/private-snapshots/"
 
+// solve sbt assembly
+resolvers += "sbt-assembly-resolver-0" at "http://scalasbt.artifactoryonline.com/scalasbt/sbt-plugin-releases"
+
 // local mvn repo
 // FIXME configure maven repo at ~/.sbt/local.sbt
 // resolvers += "Local Maven Repository" at "file:///home/gillagher/.m2/repository"
