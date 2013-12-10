@@ -89,20 +89,20 @@ class MediationComponentImpl extends MediationComponent with Logging {
     ModelFactory.createInfModel(reasoner, model)
   }
 
-  def transform(inputModel: Model, emergelModel: Model, transformationRules: List[Rule]): Model = {
+  override def transform(inputModel: Model, emergelModel: Model, transformationRules: List[Rule]): Model = {
     addMetadata(inputModel)
     addMetadata(emergelModel)
     addAssemblyRules(transformationRules)
     execute()
   }
 
-  def transform(inputModel: Model, transformationRules: List[Rule]): Model = {
+  override def transform(inputModel: Model, transformationRules: List[Rule]): Model = {
     if (emergelPreloaded.isEmpty)
       warn("emergel preloaded is empty")
     transform(inputModel, emergelPreloaded, transformationRules)
   }
 
-  def transform(inputModel: Model, emergelUrl: URL, transformationRules: List[Rule]): Model = {
+  override def transform(inputModel: Model, emergelUrl: URL, transformationRules: List[Rule]): Model = {
     addMetadata(inputModel)
     addMetadata(emergelUrl)
     addAssemblyRules(transformationRules)
