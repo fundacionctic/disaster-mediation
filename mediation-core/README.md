@@ -1,7 +1,6 @@
-
 # mediation-core
 
-Mediation component library from DISASTER fp7 project by Fundacion CTIC
+Mediation component library from [DISASTER project](https://www.disaster-fp7.eu) by [Fundación CTIC](https://www.fundacionctic.org)
 
 ----
 ## License
@@ -9,7 +8,10 @@ Mediation component library from DISASTER fp7 project by Fundacion CTIC
 All projects are licensed under the Apache 2.0 license. Read each project LICENSE file for further information.
 
 ----
-## Contents
+## Requirements
+* [Scala 2.10.3](http://scala-lang.org/)
+* [SBT 0.12.2](http://www.scala-sbt.org/0.12.2/docs/)
+
 
 ----
 ## Getting started
@@ -36,6 +38,13 @@ To execute:
       -e src/test/resources/all-classifications-one.rdf  \
       src/test/resources/dk-to-de.jenarules \
       src/test/resources/ekofisk-dk-oneresource.rdf
+	  
+----
+## Team
+Mediation component has been developed within [Fundación CTIC](https://www.fundacionctic.org) by:
+
+* Guillermo Gonzalez-Moriyon 	<mailto:guillermo.gonzalez@fundacionctic.org>
+* Carlos Tejo-Alonso 			<mailto:carlos.tejo@fundacionctic.org>
 
       
 ----
@@ -47,7 +56,7 @@ To execute:
 ----
 ## Acknowledgements
 
-All rights reserved © Disaster
+All rights reserved © [Disaster project](https://www.disaster-fp7.eu)
 
 The research leading to these results has received funding from the 
 European Union Seventh Framework Programme (FP7/2007-2013) under grant agreement nº 285069
