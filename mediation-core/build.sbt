@@ -4,7 +4,7 @@ version := "0.1-SNAPSHOT"
 
 organization := "es.ctic.disaster"
 
-scalaVersion := "2.10.0"
+scalaVersion := "2.10.3"
 
 // logging: grizzled + logback
 libraryDependencies += "org.clapper" %% "grizzled-slf4j" % "1.0.1"
