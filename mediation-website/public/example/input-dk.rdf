@@ -1,0 +1,23 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dcat="http://www.w3.org/ns/dcat#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+    xmlns:my="http://localhost:8080/tabels/project/ekofisk-dk/resource/"
+    xmlns:neogeogeometry="http://geovocab.org/geometry#"
+    xmlns:dct="http://purl.org/dc/terms/"
+    xmlns:neogeospatial="http://geovocab.org/spatial#"
+    xmlns:project="http://localhost:8080/tabels/project/ekofisk-dk/"
+    xmlns:foaf="http://xmlns.com/foaf/0.1/#"
+    xmlns:emergel="http://purl.org/emergel#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:j.0="http://www.w3.org/2003/01/geo/wgs84_pos#" > 
+  <rdf:Description rdf:about="http://localhost:8080/tabels/project/ekofisk-dk/resource/1">
+    <rdf:type rdf:resource="http://geovocab.org/spatial#Feature"/>
+    <dct:subject rdf:resource="http://purl.org/emergel/modules#DK_EMERGENCY_CONCEPT_Ambulance"/>
+  </rdf:Description>    
+  <rdf:Description rdf:about="http://purl.org/emergel/modules#DK_EMERGENCY_CONCEPT_Ambulance">
+      <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+      <skos:prefLabel>Ambulance</skos:prefLabel>
+      <skos:inScheme rdf:resource="http://purl.org/emergel/modules#DKEmergencyConcept"/>
+  </rdf:Description>
+</rdf:RDF>
