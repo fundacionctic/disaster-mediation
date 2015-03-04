@@ -43,14 +43,14 @@ To execute:
 ## Team
 Mediation component has been developed within [Fundación CTIC](https://www.fundacionctic.org) by:
 
+* Carlos Tejo-Alonso 
 * Guillermo Gonzalez-Moriyon 	<mailto:guillermo.gonzalez@fundacionctic.org>
-* Carlos Tejo-Alonso 			<mailto:carlos.tejo@fundacionctic.org>
+			
 
       
 ----
 ## Contact
-
-* Carlos Tejo-Alonso 			<mailto:carlos.tejo@fundacionctic.org>
+		
 * Guillermo Gonzalez-Moriyon 	<mailto:guillermo.gonzalez@fundacionctic.org>
 
 ----
