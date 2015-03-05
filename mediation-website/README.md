@@ -8,7 +8,7 @@ All projects are licensed under the Apache 2.0 license. Read each project LICENS
 
 ----
 ## Requirements
-* JDK 6 or later
+* JDK 6 
 * [play 2.1](http://www.playframework.org)
 
 ----
@@ -16,7 +16,7 @@ All projects are licensed under the Apache 2.0 license. Read each project LICENS
 1. Go to project root directory
 2. Start play console ($>play)
 3. Launch the application server (play>run)
-4. Run [http://localhost:9000/](http://localhost:9000/) in your web browser and have fun!
+4. Run [http://localhost:9000/disaster-fp7-mediation/](http://localhost:9000/disaster-fp7-mediation/) in your web browser and have fun!
 
 	  
 ----
